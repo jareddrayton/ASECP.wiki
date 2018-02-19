@@ -1,13 +1,7 @@
 This page is being used for general road mapping of the project.
 
-## July
+## February 2018
 
-1. Port to Python 3
-2. Add Linux compatibility
+1. Reaching 0.1 
 
-Code now running using Python 3.6.
-
-## August
-
-1.
-2.
+## March 
